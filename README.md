@@ -1,7 +1,6 @@
 # GIRAF website
 
-The public GIRAF site — a Jekyll static site (project info, app overviews, news). Not the technical
-wiki (that's `aau-giraf/wiki`, MkDocs).
+The public GIRAF site — a Jekyll static site (project info, app overviews, news).
 
 - **URL:** `https://giraf.cs.aau.dk` (canonical, set in `_config.yml`; custom domain via `CNAME`).
   The site is served at the **root** of that domain, so `baseurl` must stay `""` — do not pass a
